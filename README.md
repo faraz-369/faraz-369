@@ -41,7 +41,7 @@ I start from the real problem, choose the simplest architecture that solves it, 
 
 - **Now:** Full Stack Agentic AI Engineer at Techloset
 - **Building next:** an invoice-to-payment agent scenario for AgentFault Lab, to measure extraction errors, duplicate actions and recovery policies on real models
-- **Based in:** Faisalabad, Pakistan. Open to relocating to Germany (visa sponsorship needed)
+- **Based in:** Faisalabad, Pakistan. Open to relocate
 
 ## What I work on
 

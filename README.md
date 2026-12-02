@@ -28,7 +28,7 @@
 | I test how AI agents fail and recover | [AgentFault Lab](https://github.com/faraz-369/agentfault-lab-Web): fault injection, invariant checks, a documented 45-run baseline, [live demo](https://agentfault-lab-web.vercel.app/) |
 | I build tested backends | [PortfolioPulse](https://github.com/faraz-369/portfoliopulse): 34 tests, including PostgreSQL integration tests, versioned migrations |
 | I ship working demos | [Data quality pipeline on Hugging Face](https://huggingface.co/spaces/Faraz618/data-quality-pipeline) |
-| I commit consistently | Ranked #22 among GitHub contributors in Pakistan on [committers.top](https://user-badge.committers.top/pakistan/faraz-369) (November 2026), and listed on [Rankistan](https://rankistan.dev/#faraz-369) |
+| I commit consistently | Ranked #11 among GitHub contributors in Pakistan on [committers.top](https://user-badge.committers.top/pakistan/faraz-369) (November 2026), and listed on [Rankistan](https://rankistan.dev/#faraz-369) |
 | I can teach and explain | Section Leader, Stanford Code in Place |
 
 ---

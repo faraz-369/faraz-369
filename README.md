@@ -84,11 +84,11 @@ flowchart LR
 <p><a href="https://github.com/faraz-369/rag-agent-failure-catalog">Code</a> · <a href="https://faraz-mubeen-haider.vercel.app/projects/rag-agent-failure-catalog">Project page</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/faraz-369/portfoliopulse"><img src="assets/portfoliopulse.png" alt="Illustration of the PortfolioPulse workflow: an uploaded report fails validation, is corrected, reviewed and approved." width="100%"></a>
+<a href="https://portfolio-pulse-sand.vercel.app"><img src="assets/portfoliopulse.png" alt="Illustration of the PortfolioPulse workflow: an uploaded report fails validation, is corrected, reviewed and approved." width="100%"></a>
 <h3>PortfolioPulse</h3>
 <p>A reporting backend for several organisations. Files are validated row by row, reviewed, and counted only after approval.</p>
-<p>Database constraints reject any record that mixes two organisations, on top of the access checks in the code. It is a demonstration on synthetic data and is not deployed.</p>
-<p><a href="https://github.com/faraz-369/portfoliopulse">Code</a> · <a href="https://faraz-mubeen-haider.vercel.app/projects/portfoliopulse">Project page</a></p>
+<p>Database constraints reject any record that mixes two organisations, on top of the access checks in the code. The public demo is view-only and uses synthetic data.</p>
+<p><a href="https://portfolio-pulse-sand.vercel.app">Live demo</a> · <a href="https://github.com/faraz-369/portfolio-pulse">Code</a> · <a href="https://faraz-mubeen-haider.vercel.app/projects/portfoliopulse">Project page</a></p>
 </td>
 </tr>
 </table>

@@ -1,150 +1,143 @@
-<div align="center">
+<a href="https://faraz-mubeen-haider.vercel.app/"><img src="assets/banner.png" alt="Faraz Mubeen Haider, Backend and AI Systems Engineer. I build Python backends for AI products, then test how they fail and recover. Example: after a payment times out, a blind retry charges 99.98, while checking state first charges 49.99 once." width="100%"></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1622,100:12283d&height=210&section=header&text=Faraz%20Mubeen%20Haider&fontSize=52&fontColor=f2f6fa&fontAlignY=40&desc=Applied%20AI%20Engineer&descSize=24&descAlignY=66" alt="Faraz Mubeen Haider, Applied AI Engineer" width="100%" />
-
-**I build the Python backends behind AI features, and I test how those features fail.**
-
-`Python` &nbsp; `FastAPI` &nbsp; `PostgreSQL` &nbsp; `LLM evaluation` &nbsp; `Agent reliability`
-
-<p>
-  <a href="https://faraz369.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1f6feb?style=for-the-badge" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/faraz369"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="mailto:faraz.outreach8@gmail.com"><img src="https://img.shields.io/badge/Email-2f855a?style=for-the-badge" alt="Email" /></a>
-  <a href="https://huggingface.co/Faraz618"><img src="https://img.shields.io/badge/Hugging%20Face-b7791f?style=for-the-badge" alt="Hugging Face" /></a>
-  <a href="https://agentfault-lab-web.vercel.app/"><img src="https://img.shields.io/badge/Live%20demo-AgentFault%20Lab-5a4fcf?style=for-the-badge" alt="Live demo: AgentFault Lab" /></a>
+<p align="center">
+  <a href="https://faraz-mubeen-haider.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2148b8?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://faraz-mubeen-haider.vercel.app/evidence"><img src="https://img.shields.io/badge/Evidence_library-2148b8?style=for-the-badge" alt="Evidence library"></a>
+  <a href="https://www.linkedin.com/in/faraz369"><img src="https://img.shields.io/badge/LinkedIn-36445f?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:faraz.outreach8@gmail.com"><img src="https://img.shields.io/badge/Email-36445f?style=for-the-badge" alt="Email"></a>
 </p>
 
-<p>
-  <a href="https://user-badge.committers.top/pakistan/faraz-369"><img src="https://user-badge.committers.top/pakistan/faraz-369.svg" alt="GitHub contributor rank in Pakistan (committers.top, live)" /></a>
-  <a href="https://rankistan.dev/#faraz-369"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Frankistan-summary-api.academics-ali.workers.dev%2Fapi%2Fbadge%2Ffaraz-369&style=flat" alt="Rankistan rank (live)" /></a>
-</p>
+A payment goes through, but the response times out. An AI agent sees an error and tries again. The customer pays twice, and the dashboard reports success.
 
-</div>
+I work on that kind of failure. I build the Python, FastAPI and PostgreSQL systems around language models, put enforceable rules between the model and anything it can change, and measure what happens when a step goes wrong.
 
-## Proof at a glance
+I'm an Agentic AI Developer at Techloset in Faisalabad, Pakistan.
 
-| Claim | Where to check it |
-|---|---|
-| I test how AI agents fail and recover | [AgentFault Lab](https://github.com/faraz-369/agentfault-lab-Web): fault injection, invariant checks, a documented 45-run baseline, [live demo](https://agentfault-lab-web.vercel.app/) |
-| I build tested backends | [PortfolioPulse](https://github.com/faraz-369/portfoliopulse): 34 tests, including PostgreSQL integration tests, versioned migrations |
-| I ship working demos | [Data quality pipeline on Hugging Face](https://huggingface.co/spaces/Faraz618/data-quality-pipeline) |
-| I commit consistently | Ranked #11 among GitHub contributors in Pakistan on [committers.top](https://user-badge.committers.top/pakistan/faraz-369) (November 2026), and listed on [Rankistan](https://rankistan.dev/#faraz-369) |
-| I can teach and explain | Section Leader, Stanford Code in Place |
-
----
-
-## About
-
-I build the backend around AI features: APIs, data models, retrieval pipelines and agent workflows, with tests and evaluation, so that AI-enabled products behave predictably.
-
-I start from the real problem, choose the simplest architecture that solves it, build it with tests, and measure whether it works. I treat AI components as parts of a system that need validation and failure handling, not as black boxes.
-
-- **Now:** Full Stack Agentic AI Engineer at Techloset
-- **Building next:** an invoice-to-payment agent scenario for AgentFault Lab, to measure extraction errors, duplicate actions and recovery policies on real models
-- **Based in:** Faisalabad, Pakistan. Open to relocate
-
-## What I work on
-
-| Backend and data | AI systems reliability |
-|---|---|
-| API design with FastAPI and Pydantic | Controlled failure injection |
-| Authentication and role-based access | Structured execution traces |
-| PostgreSQL modelling, constraints, migrations | Invariant checks |
-| Validated data ingestion | Recovery-policy comparison |
-| Automated tests and CI | Reproducible evaluation |
+| Result | How it was measured | Check it |
+|:--|:--|:--|
+| **53 of 60** database questions answered correctly | 27 of 30 on questions never used for tuning | [QueryLens evaluation](https://github.com/faraz-369/QueryLens#evaluation) |
+| **10 of 10** blind retries unsafe, **0 of 10** with a state check | Seeded simulation of a payment that times out after it succeeds | [RetryGuard benchmark](https://github.com/faraz-369/retryguard#benchmark-simulated-policies) |
+| **10** silent AI failures, each reproduced, detected and mitigated | Offline code that needs no API key | [RAG Agent Failure Catalog](https://github.com/faraz-369/rag-agent-failure-catalog#the-catalog) |
+| **2** years teaching Python for Stanford Code in Place | Credentials hosted by Stanford | [2026](https://digitalcredential.stanford.edu/check/E9C53516065E0F9B8E55387991CADE9A067B02CFE3367DF4A852F321F26114B4Z0cvamtYRSsrcFhJWUI4Nk1pSkRpKzU4YjN3ajBDaXAxSHhiM1NsUkVJdlFjUmwz) · [2025](https://digitalcredential.stanford.edu/check/DD8CB3B2B373B57B64504BE90B726A1947CC4D7948473921819D8A046BA96B48S2tiWkszRjhKSXl1MENFWnQ1ZHRQN25pSFV6ZnZKN3o3MzQyREZaNXl2aUhiZit2) |
 
 ## Featured projects
 
-### AgentFault Lab
+### RetryGuard: is it safe for the agent to try again?
 
-A testing harness for failure and recovery behaviour in multi-step agent workflows.
+<a href="https://retryguard.vercel.app"><img src="assets/retryguard.png" alt="RetryGuard comparing two runs step by step. The blind retry charges the payment again and breaks the single-charge rule. The state-aware run resumes and finishes safely." width="100%"></a>
 
-**Problem:** agents call tools that time out, throw errors or return malformed data. A naive retry can repeat a side effect or report a task as done when it is not, and these failures are hard to compare without controlled, repeatable experiments.
+**Problem.** Success rate hides damage. An agent can finish its task and still charge a customer twice.
 
-- Injects timeouts, exceptions and malformed responses into workflow steps
-- Records structured execution traces and workflow state (JSONL and SQLite)
-- Checks explicit invariants, such as "no duplicated operation" and "no false completion"
-- Compares no-recovery, blind-retry and state-aware recovery policies
-- Runs reproducible experiments through a FastAPI service, a CLI and a web dashboard
+**What I built.** A lab that injects faults into multi-step workflows, records every tool call and state change, and checks explicit rules such as "charge once". It compares recovery policies on the same failure.
 
-**Stack:** Python · FastAPI · Pydantic · SQLite · Pytest · Docker · Next.js
+| When a payment times out after it succeeds | Task success | Unsafe runs |
+|:--|:-:|:-:|
+| No recovery | 0% | 0 of 10 |
+| Blind retry | **100%** | **10 of 10** |
+| State-aware recovery | **100%** | **0 of 10** |
 
-**Status:** research prototype with a documented 45-run simulated baseline. In the simulator, blind retry duplicated a state-changing update that state-aware recovery avoided. It is not proof of production-wide agent reliability; the benchmark methodology and limits are in `docs/`.
+**Worth a look.** The side effect is recorded *before* the timeout is raised, because that is what happens when a provider takes the money and the network drops. Without that, the duplicate charge would be invisible in the trace.
 
-[Repository](https://github.com/faraz-369/agentfault-lab-Web) · [Live demo](https://agentfault-lab-web.vercel.app/)
+**Limits.** These are simulated scenarios with ten seeded runs per policy, not production traffic.
 
-### PortfolioPulse
+`Python` `FastAPI` `PostgreSQL` `Next.js` `Pytest` `Playwright`
 
-A multi-tenant reporting backend focused on data integrity.
+**[Live demo](https://retryguard.vercel.app)** · [Code](https://github.com/faraz-369/retryguard) · [Design decisions](https://github.com/faraz-369/retryguard/blob/main/docs/design-decisions.md) · [Video](https://youtu.be/ae_u0cYyNzc) · [Project page](https://faraz-mubeen-haider.vercel.app/projects/retryguard)
 
-**Problem:** reporting data for several tenants has to stay separated, validated and auditable.
+### QueryLens: ask a database in plain English, without trusting the model
 
-- Tenant-aware data separation
-- JWT authentication and role-based access
-- Validated CSV ingestion
-- PostgreSQL constraints and relational modelling, with versioned Alembic migrations
-- Approval workflow and audit records
+<a href="https://query-lens-rust.vercel.app"><img src="assets/querylens.png" alt="QueryLens answering a revenue question, showing the SQL that ran, the safety checks it passed and the assumptions the model made." width="100%"></a>
 
-**Stack:** Python · FastAPI · PostgreSQL · SQLAlchemy · Alembic · Docker · Pytest
+**Problem.** Many text-to-SQL demos run whatever the model writes and hide the query, so a bad one can do damage and a wrong answer looks right.
 
-**Status:** working application on synthetic data. 34 tests passed in a local run on 10 November 2026, including five PostgreSQL integration tests. Not deployed and not security-audited.
+**What I built.** An app that treats model output as untrusted input. Every answer shows the exact SQL that ran, the checks it passed and the assumptions behind it.
 
-[Repository](https://github.com/faraz-369/portfoliopulse)
+```mermaid
+flowchart LR
+    Q[Question] --> P[Model writes a plan]
+    P -->|unclear| C[Asks you to clarify]
+    P --> G[Parser allows only SELECT<br/>on known tables]
+    G -->|rejected| P
+    G --> D[(PostgreSQL<br/>read-only role)]
+    D --> A[Answer, SQL and checks]
+```
 
-### More repositories
+**Worth a look.** The first score was 33 of 60. When I reviewed the failures, 20 were mistakes in my scorer, not in the answers. I fixed the scorer, re-scored the same saved answers and published both numbers.
 
-| Project | What it is | Stack |
-|---|---|---|
-| [RAG Agent Failure Catalog](https://github.com/faraz-369/rag-agent-failure-catalog) | Reproducible failure modes in RAG and agent workflows (ungrounded answers, retrieval misses, tool loops, premature termination), with detection and mitigation examples | Python, Pytest |
-| [ComplianceRAG](https://github.com/faraz-369/ComplianceRAG) | Multi-agent RAG application in which a critic agent checks answers for citation support and groundedness | Python, FAISS, Sentence Transformers, Gradio |
-| [Data Quality & Anomaly Detection](https://github.com/faraz-369/data-quality-pipeline) | CSV validation and anomaly detection (Isolation Forest, z-score) with downloadable reports. [Live demo](https://huggingface.co/spaces/Faraz618/data-quality-pipeline) | Python, Pandas, scikit-learn, Gradio |
-| [Advanced Leads Generation AI](https://github.com/faraz-369/AdvancedLeadsGeneration-AI) | Multi-agent lead assessment with historical deal context. IBM Granite Generative AI Hackathon winning team project | Python |
+**Limits.** My own measurement: one database, one model, 60 questions.
 
-## Technical toolkit
+`Python` `FastAPI` `PostgreSQL` `SQLGlot` `Docker` `Pytest`
 
-| Area | Tools and practices |
-|---|---|
-| Backend | Python, FastAPI, Pydantic, REST APIs, JWT authentication, role-based access |
-| Data | PostgreSQL, SQL, SQLAlchemy, Alembic, SQLite, Pandas |
-| Applied AI | LLM API integration (Groq, Hugging Face), RAG with FAISS and Sentence Transformers, multi-agent workflows, LangChain, scikit-learn |
-| Quality and evaluation | Pytest, failure injection, structured traces, invariant checks, reproducible experiments |
-| Delivery | Docker, Docker Compose, GitHub Actions, Git |
+**[Live demo](https://query-lens-rust.vercel.app)** · [Code](https://github.com/faraz-369/QueryLens) · [Decision records](https://github.com/faraz-369/QueryLens/tree/main/docs/adr) · [Security notes](https://github.com/faraz-369/QueryLens/blob/main/docs/SECURITY.md) · [Project page](https://faraz-mubeen-haider.vercel.app/projects/querylens)
 
-**Learning now:** tracing and evals on real agent frameworks, TypeScript, cloud deployment and monitoring, AI security and prompt injection.
+<sub>Both demos run on free hosting, so the first request can take up to a minute.</sub>
+
+## Supporting projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/faraz-369/rag-agent-failure-catalog"><img src="assets/rag-failure-catalog.png" alt="Illustration of the citation-drift check: two citations are supported, one points to the wrong source and one has no support." width="100%"></a>
+<h3>RAG Agent Failure Catalog</h3>
+<p>Some AI failures raise no error: a citation that doesn't support its claim, a tool that fails quietly, a number that was never in the source.</p>
+<p>Each of the ten entries has code to trigger the failure, detect it and reduce it. The examples are constructed, not failure rates from live systems.</p>
+<p><a href="https://github.com/faraz-369/rag-agent-failure-catalog">Code</a> · <a href="https://faraz-mubeen-haider.vercel.app/projects/rag-agent-failure-catalog">Project page</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/faraz-369/portfoliopulse"><img src="assets/portfoliopulse.png" alt="Illustration of the PortfolioPulse workflow: an uploaded report fails validation, is corrected, reviewed and approved." width="100%"></a>
+<h3>PortfolioPulse</h3>
+<p>A reporting backend for several organisations. Files are validated row by row, reviewed, and counted only after approval.</p>
+<p>Database constraints reject any record that mixes two organisations, on top of the access checks in the code. It is a demonstration on synthetic data and is not deployed.</p>
+<p><a href="https://github.com/faraz-369/portfoliopulse">Code</a> · <a href="https://faraz-mubeen-haider.vercel.app/projects/portfoliopulse">Project page</a></p>
+</td>
+</tr>
+</table>
+
+## How I make engineering decisions
+
+| I choose | Why | The cost |
+|:--|:--|:--|
+| **A parser and a read-only database role**, instead of telling the model to "only write SELECT" | A prompt is a request, not a control | Some safe queries are rejected |
+| **Rules checked in code**, instead of asking a second model to judge | The same run always gets the same verdict | It only catches what I define |
+| **Comparing query results**, instead of comparing SQL text | Different queries can both be right | It needs reference answers and a live database |
+| **A simulator first**, instead of starting with a live model | It separates system bugs from model randomness | Results don't carry over to real models automatically |
+
+I use AI coding tools. The design, review and testing are my responsibility.
 
 ## Experience
 
-| Organisation | Role | Period |
-|---|---|---|
-| Techloset | Full Stack Agentic AI Engineer | Nov 2026 – Present |
-| MUSTER (Qatar-based startup) | Product Engineer | Jan 2026 – Oct 2026 |
-| 1337 Ventures accelerator | Backend Developer, startup team (six-week sprint) | 2025 |
-| NIC Faisalabad | Data Analytics Intern | Jan 2024 – Aug 2024 |
-| Stanford Code in Place | Section Leader (volunteer) | 2026 |
+| Role | What I did |
+|:--|:--|
+| **[Agentic AI Developer, Techloset](https://faraz-mubeen-haider.vercel.app/experience/techloset)**<br>Nov 2026 to present | Turn client needs into technical requirements and work on LLM-integrated workflows with the engineering team. |
+| **[Product Engineer, MUSTER](https://faraz-mubeen-haider.vercel.app/experience/muster-broker-copilot)**<br>Jan to Oct 2026, remote | Mapped how property brokers in Qatar qualify enquiries, then built a [browser demo](https://brokercopilot-ai-dem-fnqn.bolt.host/) and a Telegram flow. It stayed a prototype, with no paying customers. |
+| **[Section Leader, Stanford Code in Place](https://faraz-mubeen-haider.vercel.app/experience/stanford-code-in-place)**<br>2025 and 2026, volunteer | Taught introductory Python to a small live class in two consecutive years. |
+| **[AI and data intern, NIC Faisalabad](https://faraz-mubeen-haider.vercel.app/experience/nic-data-engineering)**<br>May to Jul 2024 | Worked on Python and PostgreSQL reporting workflows for startup data. |
 
-Details are on [LinkedIn](https://www.linkedin.com/in/faraz369) and in my [CV](https://faraz369.vercel.app/Faraz_Mubeen_Haider_CV.pdf).
+BS Software Engineering, National University of Modern Languages (NUML), Faisalabad, 2026. My full history is on the [portfolio](https://faraz-mubeen-haider.vercel.app/).
 
-**Education:** BS Software Engineering, National University of Modern Languages (NUML), Faisalabad, 2026.
+> "He expertly worked with APIs and played a pivotal role in implementing the AI assistant within the given timeframe, demonstrating his technical expertise and problem-solving skills."
+>
+> **Vaea Garrido**, hackathon teammate, [on LinkedIn](https://www.linkedin.com/in/faraz369/details/recommendations/)
 
-## Recognition and proof
+## Research and recognition
 
-| What | Detail | Verify |
-|---|---|---|
-| Top GitHub contributor in Pakistan | Ranked #22 on committers.top, November 2026 | [Live rank](https://user-badge.committers.top/pakistan/faraz-369) |
-| Rankistan developer ranking | Listed among ranked Pakistani developers | [Live rank](https://rankistan.dev/#faraz-369) |
-| IBM Granite Generative AI Hackathon | Winning team (PolyEns), project: Advanced Leads Generation AI | [Project page](https://lablab.ai/event/generative-ai-hackathon-with-ibm-granite/polyens/advancedleadsgeneration-ai) · [Code](https://github.com/faraz-369/AdvancedLeadsGeneration-AI) |
-| Stanford Code in Place | Section Leader (volunteer), 2026: taught Python to beginners | Certificate on request |
-| AlgoVerse Research Program | Accepted participant, 45% merit scholarship | Certificate on request |
-| CS50 Puzzle Day | Team Cipher Cracker, 9 puzzles solved | Certificate on request |
-| BICON incubation, NUML | BillBachao selected for incubation | Certificate on request |
-| Hackathons | AI prototypes built in 13+ international online hackathons on lablab.ai, 2024–2026 | [lablab.ai profile](https://lablab.ai/u/@Faraz_Mubeen) |
+- **[SafeLite](https://drive.google.com/file/d/1-n_fBNx1M050bD0n-33sCauIhsugFoAy/view), independent paper, 2026.** I tested whether a small language model can plan robot actions safely in simulation. Every plan passed the safety rules, yet no task succeeded. I published that negative result because a valid plan is not a working one. Self-published, not peer reviewed.
+- **[BillBachao](https://faraz-mubeen-haider.vercel.app/experience/bicon-billbachao), final-year team project, 2026.** A WhatsApp-first assistant that explains Pakistani electricity bills charge by charge. It was selected for BICON-NUML Cohort 10, as [announced by the university's Computing Society](https://lnkd.in/p/dqmus2uK). I am one of three authors.
+- **[CALICO Spring 2025](https://faraz-mubeen-haider.vercel.app/experience/calico-spring-2025), team of three.** Placed 96th in a programming contest run by UC Berkeley students, solving in Python.
+- **[CS50x Puzzle Day 2025](https://faraz-mubeen-haider.vercel.app/experience/cs50-puzzle-day), team event.** Solved all nine puzzles in Harvard's CS50 event.
+- **[Hackathons on lablab](https://lablab.build/u/%40Faraz_Mubeen), 2025 to 2026.** Twelve team submissions, including [AdvancedLeads AI](https://faraz-mubeen-haider.vercel.app/experience/ibm-granite-hackathon) for the IBM Granite hackathon, where two agents argue over a sales lead and a third decides.
 
----
+## Tools I work with
 
-<div align="center">
+| Area | Tools |
+|:--|:--|
+| Backend and data | Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, Pandas |
+| Applied AI | RAG, embeddings, FAISS, tool calling, structured outputs, LangChain, LangGraph |
+| Reliability | Pytest, held-out evaluation sets, fault injection, rule checks, execution traces |
+| Delivery | Docker, GitHub Actions, Render, Vercel |
 
-**Open to conversations about applied AI engineering, backend roles and reliable agent systems.**
+## Get in touch
 
-[Email](mailto:faraz.outreach8@gmail.com) · [LinkedIn](https://www.linkedin.com/in/faraz369) · [Portfolio](https://faraz369.vercel.app/)
+I'm interested in applied AI and Python backend work, especially where an AI system has to take real actions safely. If your agent does something you can't explain or safely retry, I'd like to hear about it.
 
-</div>
+**[Email me](mailto:faraz.outreach8@gmail.com)** · [LinkedIn](https://www.linkedin.com/in/faraz369) · [Portfolio](https://faraz-mubeen-haider.vercel.app/) · [Evidence library](https://faraz-mubeen-haider.vercel.app/evidence) · [All repositories](https://github.com/faraz-369?tab=repositories)

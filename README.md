@@ -121,7 +121,7 @@ BS Software Engineering, National University of Modern Languages (NUML), Faisala
 
 ## Research and recognition
 
-- **[SafeLite](https://drive.google.com/file/d/1-n_fBNx1M050bD0n-33sCauIhsugFoAy/view), independent paper, 2026.** I tested whether a small language model can plan robot actions safely in simulation. Every plan passed the safety rules, yet no task succeeded. I published that negative result because a valid plan is not a working one. Self-published, not peer reviewed.
+- **[SafeLite](https://github.com/faraz-369/SafeLite/blob/main/paper/SafeLite-v2.pdf), independent paper, 2026.** I tested whether robot failures in simulation come from the AI model's plan or from the controller. With a working controller, four models completed 50% to 100% of runs. Version 1 reported 0% because of a software error, and [the correction](https://github.com/faraz-369/SafeLite#what-went-wrong) explains it. Self-published, not peer reviewed.
 - **[BillBachao](https://faraz-mubeen-haider.vercel.app/experience/bicon-billbachao), final-year team project, 2026.** A WhatsApp-first assistant that explains Pakistani electricity bills charge by charge. It was selected for BICON-NUML Cohort 10, as [announced by the university's Computing Society](https://lnkd.in/p/dqmus2uK). I am one of three authors.
 - **[CALICO Spring 2025](https://faraz-mubeen-haider.vercel.app/experience/calico-spring-2025), team of three.** Placed 96th in a programming contest run by UC Berkeley students, solving in Python.
 - **[CS50x Puzzle Day 2025](https://faraz-mubeen-haider.vercel.app/experience/cs50-puzzle-day), team event.** Solved all nine puzzles in Harvard's CS50 event.
